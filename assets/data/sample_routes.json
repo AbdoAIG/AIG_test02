@@ -1,0 +1,144 @@
+{
+  "cities": [
+    {
+      "id": "cairo",
+      "name_ar": "القاهرة",
+      "name_en": "Cairo",
+      "center_lat": 30.0444,
+      "center_lng": 31.2357
+    },
+    {
+      "id": "alexandria",
+      "name_ar": "الإسكندرية",
+      "name_en": "Alexandria",
+      "center_lat": 31.2001,
+      "center_lng": 29.9187
+    }
+  ],
+  "routes": [
+    {
+      "id": "microbus_cairo_15",
+      "city": "cairo",
+      "name_ar": "ميكروباص خط 15",
+      "name_en": "Microbus Line 15",
+      "type": "microbus",
+      "line_number": "15",
+      "start_name": "ميدان التحرير",
+      "end_name": "مدينة نصر",
+      "start_lat": 30.0444,
+      "start_lng": 31.2357,
+      "end_lat": 30.0625,
+      "end_lng": 31.3400,
+      "fare": 7.5,
+      "estimated_minutes_min": 25,
+      "estimated_minutes_max": 35,
+      "operating_hours_start": "05:00",
+      "operating_hours_end": "23:00",
+      "areas_passed": ["وسط البلد", "الماظة", "العباسية", "مدينة نصر"],
+      "stops": [
+        {"name_ar": "ميدان التحرير", "lat": 30.0444, "lng": 31.2357, "order": 1},
+        {"name_ar": "الماظة", "lat": 30.0500, "lng": 31.2600, "order": 2},
+        {"name_ar": "العباسية", "lat": 30.0550, "lng": 31.2800, "order": 3},
+        {"name_ar": "مدينة نصر", "lat": 30.0625, "lng": 31.3400, "order": 4}
+      ]
+    },
+    {
+      "id": "metro_cairo_1",
+      "city": "cairo",
+      "name_ar": "المترو الخط الأول",
+      "name_en": "Metro Line 1",
+      "type": "metro",
+      "line_number": "1",
+      "start_name": "المطرية",
+      "end_name": " Helwan",
+      "start_lat": 30.1167,
+      "start_lng": 31.3167,
+      "end_lat": 29.8500,
+      "end_lng": 31.3333,
+      "fare": 8.0,
+      "estimated_minutes_min": 45,
+      "estimated_minutes_max": 55,
+      "operating_hours_start": "05:30",
+      "operating_hours_end": "23:30",
+      "areas_passed": ["المطرية", "عين شمس", "المرج", "العباسية", "التحرير", "الجيزة", "حلوان"]
+    },
+    {
+      "id": "microbus_alex_20",
+      "city": "alexandria",
+      "name_ar": "ميكروباص خط 20",
+      "name_en": "Microbus Line 20",
+      "type": "microbus",
+      "line_number": "20",
+      "start_name": "الموقف الجديد",
+      "end_name": "محطة مصر",
+      "start_lat": 31.2001,
+      "start_lng": 29.9187,
+      "end_lat": 31.2412,
+      "end_lng": 30.0444,
+      "fare": 5.0,
+      "estimated_minutes_min": 15,
+      "estimated_minutes_max": 20,
+      "operating_hours_start": "06:00",
+      "operating_hours_end": "23:00",
+      "areas_passed": ["المنشية", "محطة الرمل", "سيدي جابر"],
+      "stops": [
+        {"name_ar": "الموقف الجديد", "lat": 31.2001, "lng": 29.9187, "order": 1},
+        {"name_ar": "محطة الرمل", "lat": 31.2050, "lng": 29.9210, "order": 2},
+        {"name_ar": "سيدي جابر", "lat": 31.2100, "lng": 29.9250, "order": 3},
+        {"name_ar": "محطة مصر", "lat": 31.2412, "lng": 30.0444, "order": 4}
+      ]
+    },
+    {
+      "id": "tram_alex_1",
+      "city": "alexandria",
+      "name_ar": "ترام الرمل",
+      "name_en": "Raml Tram",
+      "type": "tram",
+      "line_number": "1",
+      "start_name": "الموقف الجديد",
+      "end_name": "أبو قير",
+      "start_lat": 31.2001,
+      "start_lng": 29.9187,
+      "end_lat": 31.3200,
+      "end_lng": 30.0600,
+      "fare": 3.0,
+      "estimated_minutes_min": 45,
+      "estimated_minutes_max": 60,
+      "operating_hours_start": "06:00",
+      "operating_hours_end": "21:00",
+      "areas_passed": ["المنشية", "الرمل", "سابا باشا", "إبراهيمية", "أبو قير"]
+    }
+  ],
+  "places": [
+    {
+      "id": "place_1",
+      "name_ar": "محطة مصر",
+      "name_en": "Misr Station",
+      "city": "cairo",
+      "area": "رمسيس",
+      "lat": 30.0626,
+      "lng": 31.2470,
+      "type": "station"
+    },
+    {
+      "id": "place_2",
+      "name_ar": "ميدان التحرير",
+      "name_en": "Tahrir Square",
+      "city": "cairo",
+      "area": "وسط البلد",
+      "lat": 30.0444,
+      "lng": 31.2357,
+      "type": "landmark"
+    },
+    {
+      "id": "place_3",
+      "name_ar": "الموقف الجديد",
+      "name_en": "New Station",
+      "city": "alexandria",
+      "area": "المنشية",
+      "lat": 31.2001,
+      "lng": 29.9187,
+      "type": "station"
+    }
+  ]
+}
